@@ -1,5 +1,5 @@
 <footer>
-    <p>&copy; <?php echo date('Y'); ?> <?php bloginfo('name'); ?></p>
+    <p>&copy; 2026 TK</p>
 </footer>
 </div>
 </body>
